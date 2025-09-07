@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "tool": { "type": "string", "enum": ["search", "math", "weather"] },
+    "params": {
+      "type": "object",
+      "properties": {
+        "query": { "type": "string" },
+        "limit": { "type": "integer", "minimum": 1 }
+      },
+      "required": ["query"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["tool", "params"],
+  "additionalProperties": false
+}

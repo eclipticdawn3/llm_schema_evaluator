@@ -1,0 +1,6 @@
+[
+  {"tool": "search", "params": {"query": "AI resume tips", "limit": 5}},
+  {"tool": "math", "params": {}},
+  {"tool": "weather", "params": {"query": "Addis Ababa", "limit": "5"}},
+  {"tool": "translate", "params": {"query": "hello"}}
+]
